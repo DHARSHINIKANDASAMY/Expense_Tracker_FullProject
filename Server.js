@@ -9,8 +9,8 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({extended:true}));//url link should be true as http localhost
 
-const MONGO_URI='mongodb+srv://DharshiniKandasamy:dharshinik@cluster0.oqi8ht8.mongodb.net/expense?retryWrites=true&w=majority&appName=Cluster0';
-//http://localhost:3000/expenseDB
+ const MONGO_URI='mongodb+srv://DharshiniKandasamy:dharshinik@cluster0.oqi8ht8.mongodb.net/expense?retryWrites=true&w=majority&appName=Cluster0';
+// const MONGO_URI="mongodb://localhost:27017/expenseDB";
 mongoose.connect(MONGO_URI)
     .then(()=>console.log("MongoDB connected successfully"))
     .catch(err=>{
